@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0F7F4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4E8DF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="300" rx="12" fill="url(#bg)" />
+  <!-- Step number -->
+  <circle cx="50" cy="40" r="22" fill="#1B4D3E" />
+  <text x="50" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="white">2</text>
+  <!-- Ground -->
+  <ellipse cx="200" cy="225" rx="160" ry="12" fill="#2A6B55" opacity="0.15" />
+  <!-- Cow (simplified side view) -->
+  <ellipse cx="220" cy="140" rx="65" ry="38" fill="#1B4D3E" />
+  <!-- Cow head -->
+  <ellipse cx="150" cy="118" rx="24" ry="20" fill="#1B4D3E" />
+  <!-- Horns -->
+  <path d="M138 102 Q130 88 136 80" stroke="#E8913A" stroke-width="3" fill="none" stroke-linecap="round" />
+  <path d="M162 102 Q170 88 164 80" stroke="#E8913A" stroke-width="3" fill="none" stroke-linecap="round" />
+  <!-- Eye -->
+  <circle cx="142" cy="114" r="3" fill="white" />
+  <circle cx="142" cy="114" r="1.5" fill="#143B2F" />
+  <!-- Snout -->
+  <ellipse cx="134" cy="126" rx="8" ry="5" fill="#2A6B55" />
+  <!-- Cow legs -->
+  <rect x="175" y="170" width="9" height="40" rx="3" fill="#1B4D3E" />
+  <rect x="195" y="170" width="9" height="40" rx="3" fill="#1B4D3E" />
+  <rect x="248" y="170" width="9" height="40" rx="3" fill="#1B4D3E" />
+  <rect x="268" y="170" width="9" height="40" rx="3" fill="#1B4D3E" />
+  <!-- Udder -->
+  <ellipse cx="220" cy="178" rx="15" ry="10" fill="#2A6B55" />
+  <!-- Tail -->
+  <path d="M285 135 Q300 140 298 165" stroke="#1B4D3E" stroke-width="3" fill="none" stroke-linecap="round" />
+  <!-- Milk bucket -->
+  <path d="M205 190 L200 225 L240 225 L235 190 Z" fill="none" stroke="#1B4D3E" stroke-width="2.5" />
+  <path d="M200 225 Q220 230 240 225" fill="none" stroke="#1B4D3E" stroke-width="2.5" />
+  <!-- Bucket handle -->
+  <path d="M205 190 Q220 182 235 190" fill="none" stroke="#1B4D3E" stroke-width="2" />
+  <!-- Milk drops -->
+  <path d="M218 182 L216 188" stroke="white" stroke-width="2" opacity="0.7" stroke-linecap="round" />
+  <path d="M222 183 L221 189" stroke="white" stroke-width="2" opacity="0.6" stroke-linecap="round" />
+  <!-- Milk level in bucket -->
+  <rect x="202" y="210" width="36" height="14" rx="2" fill="white" opacity="0.4" />
+  <!-- Hand milking gesture (simplified) -->
+  <ellipse cx="215" cy="185" rx="8" ry="5" fill="#E8913A" opacity="0.6" />
+  <!-- Title -->
+  <text x="200" y="268" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#1B4D3E">Hand Milking</text>
+</svg>

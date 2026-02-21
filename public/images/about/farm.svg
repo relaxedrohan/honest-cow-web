@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F0FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="wall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E8913A;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#D47A2A;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="600" height="400" rx="12" fill="url(#sky)" />
+  <!-- Sun -->
+  <circle cx="500" cy="70" r="45" fill="#E8913A" opacity="0.8" />
+  <circle cx="500" cy="70" r="55" fill="#E8913A" opacity="0.15" />
+  <!-- Clouds -->
+  <g fill="white" opacity="0.7">
+    <ellipse cx="120" cy="60" rx="50" ry="18" />
+    <ellipse cx="160" cy="52" rx="40" ry="15" />
+    <ellipse cx="85" cy="55" rx="35" ry="14" />
+  </g>
+  <g fill="white" opacity="0.5">
+    <ellipse cx="350" cy="80" rx="45" ry="16" />
+    <ellipse cx="390" cy="72" rx="35" ry="14" />
+  </g>
+  <!-- Far mountains/hills -->
+  <path d="M0 250 Q100 190 200 230 Q350 180 450 220 Q520 200 600 210 L600 400 L0 400 Z" fill="#2A6B55" opacity="0.4" />
+  <!-- Green field -->
+  <path d="M0 280 Q150 250 300 270 Q450 250 600 260 L600 400 L0 400 Z" fill="#2A6B55" opacity="0.7" />
+  <!-- Barn/farm building -->
+  <!-- Main building -->
+  <rect x="200" y="190" width="140" height="100" fill="url(#wall)" />
+  <!-- Roof -->
+  <polygon points="190,190 270,130 350,190" fill="#1B4D3E" />
+  <!-- Roof ridge -->
+  <line x1="270" y1="130" x2="270" y2="125" stroke="#1B4D3E" stroke-width="4" stroke-linecap="round" />
+  <!-- Barn door -->
+  <rect x="245" y="230" width="50" height="60" rx="25 25 0 0" fill="#1B4D3E" />
+  <line x1="270" y1="230" x2="270" y2="290" stroke="#143B2F" stroke-width="1.5" />
+  <!-- Barn windows -->
+  <rect x="212" y="210" width="22" height="18" rx="2" fill="#87CEEB" opacity="0.6" stroke="#1B4D3E" stroke-width="1.5" />
+  <line x1="223" y1="210" x2="223" y2="228" stroke="#1B4D3E" stroke-width="1" />
+  <line x1="212" y1="219" x2="234" y2="219" stroke="#1B4D3E" stroke-width="1" />
+  <rect x="306" y="210" width="22" height="18" rx="2" fill="#87CEEB" opacity="0.6" stroke="#1B4D3E" stroke-width="1.5" />
+  <line x1="317" y1="210" x2="317" y2="228" stroke="#1B4D3E" stroke-width="1" />
+  <line x1="306" y1="219" x2="328" y2="219" stroke="#1B4D3E" stroke-width="1" />
+  <!-- Hay loft window -->
+  <circle cx="270" cy="165" r="12" fill="#87CEEB" opacity="0.5" stroke="#1B4D3E" stroke-width="1.5" />
+  <line x1="270" y1="153" x2="270" y2="177" stroke="#1B4D3E" stroke-width="1" />
+  <line x1="258" y1="165" x2="282" y2="165" stroke="#1B4D3E" stroke-width="1" />
+  <!-- Silo -->
+  <rect x="355" y="170" width="35" height="120" rx="4" fill="#E8913A" opacity="0.6" stroke="#1B4D3E" stroke-width="1.5" />
+  <ellipse cx="372" cy="170" rx="18" ry="6" fill="#1B4D3E" />
+  <line x1="355" y1="200" x2="390" y2="200" stroke="#1B4D3E" stroke-width="0.8" opacity="0.4" />
+  <line x1="355" y1="230" x2="390" y2="230" stroke="#1B4D3E" stroke-width="0.8" opacity="0.4" />
+  <line x1="355" y1="260" x2="390" y2="260" stroke="#1B4D3E" stroke-width="0.8" opacity="0.4" />
+  <!-- Fence -->
+  <g stroke="#8B7355" stroke-width="2" fill="none" opacity="0.6">
+    <line x1="80" y1="290" x2="80" y2="265" />
+    <line x1="120" y1="288" x2="120" y2="263" />
+    <line x1="160" y1="285" x2="160" y2="260" />
+    <line x1="80" y1="272" x2="160" y2="267" />
+    <line x1="80" y1="282" x2="160" y2="277" />
+    <line x1="420" y1="280" x2="420" y2="255" />
+    <line x1="460" y1="278" x2="460" y2="253" />
+    <line x1="500" y1="275" x2="500" y2="250" />
+    <line x1="540" y1="273" x2="540" y2="248" />
+    <line x1="420" y1="262" x2="540" y2="255" />
+    <line x1="420" y1="272" x2="540" y2="265" />
+  </g>
+  <!-- Cow silhouettes in field -->
+  <g fill="#1B4D3E" opacity="0.5">
+    <ellipse cx="110" cy="300" rx="22" ry="11" />
+    <circle cx="94" cy="293" r="6" />
+    <ellipse cx="480" cy="295" rx="20" ry="10" />
+    <circle cx="496" cy="288" r="5.5" />
+    <ellipse cx="530" cy="300" rx="18" ry="9" />
+    <circle cx="515" cy="294" r="5" />
+  </g>
+  <!-- Foreground grass -->
+  <path d="M0 330 Q100 310 200 325 Q350 305 500 320 Q560 315 600 320 L600 400 L0 400 Z" fill="#1B4D3E" opacity="0.6" />
+  <!-- Trees -->
+  <g>
+    <!-- Tree 1 -->
+    <rect x="55" y="260" width="8" height="35" fill="#8B7355" opacity="0.7" />
+    <circle cx="59" cy="245" r="20" fill="#1B4D3E" opacity="0.7" />
+    <circle cx="48" cy="252" r="14" fill="#2A6B55" opacity="0.6" />
+    <circle cx="70" cy="250" r="16" fill="#2A6B55" opacity="0.6" />
+    <!-- Tree 2 -->
+    <rect x="555" y="250" width="7" height="30" fill="#8B7355" opacity="0.7" />
+    <circle cx="558" cy="235" r="18" fill="#1B4D3E" opacity="0.7" />
+    <circle cx="548" cy="242" r="12" fill="#2A6B55" opacity="0.6" />
+    <circle cx="568" cy="240" r="14" fill="#2A6B55" opacity="0.6" />
+  </g>
+  <!-- Path to barn -->
+  <path d="M270 290 Q268 330 265 370 Q263 390 260 400" stroke="#D4C8A0" stroke-width="20" fill="none" opacity="0.3" stroke-linecap="round" />
+</svg>

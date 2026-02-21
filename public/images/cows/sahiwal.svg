@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0F7F4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4E8DF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="400" height="300" rx="12" fill="url(#bg)" />
+  <!-- Ground -->
+  <ellipse cx="200" cy="235" rx="140" ry="15" fill="#2A6B55" opacity="0.2" />
+  <!-- Cow body (Sahiwal is stocky) -->
+  <ellipse cx="200" cy="170" rx="72" ry="42" fill="#1B4D3E" />
+  <!-- Cow head -->
+  <ellipse cx="128" cy="148" rx="26" ry="22" fill="#1B4D3E" />
+  <!-- Sahiwal short curved horns -->
+  <path d="M115 130 Q108 115 115 108" stroke="#E8913A" stroke-width="4" fill="none" stroke-linecap="round" />
+  <path d="M142 130 Q148 115 142 108" stroke="#E8913A" stroke-width="4" fill="none" stroke-linecap="round" />
+  <!-- Ears -->
+  <ellipse cx="107" cy="145" rx="10" ry="5" fill="#2A6B55" transform="rotate(-20 107 145)" />
+  <ellipse cx="150" cy="140" rx="10" ry="5" fill="#2A6B55" transform="rotate(20 150 140)" />
+  <!-- Hump (moderate) -->
+  <ellipse cx="215" cy="132" rx="18" ry="14" fill="#1B4D3E" />
+  <!-- Dewlap (Sahiwal has prominent dewlap) -->
+  <path d="M120 160 Q115 180 125 185 Q135 178 130 165" fill="#2A6B55" opacity="0.7" />
+  <!-- Eye -->
+  <circle cx="118" cy="144" r="3" fill="white" />
+  <circle cx="118" cy="144" r="1.5" fill="#143B2F" />
+  <!-- Snout -->
+  <ellipse cx="110" cy="158" rx="9" ry="6" fill="#2A6B55" />
+  <!-- Legs -->
+  <rect x="155" y="202" width="11" height="33" rx="3" fill="#1B4D3E" />
+  <rect x="175" y="202" width="11" height="33" rx="3" fill="#1B4D3E" />
+  <rect x="230" y="202" width="11" height="33" rx="3" fill="#1B4D3E" />
+  <rect x="250" y="202" width="11" height="33" rx="3" fill="#1B4D3E" />
+  <!-- Tail -->
+  <path d="M272 168 Q290 172 288 198 Q286 208 283 213" stroke="#1B4D3E" stroke-width="3" fill="none" stroke-linecap="round" />
+  <ellipse cx="283" cy="216" rx="4" ry="6" fill="#1B4D3E" />
+  <!-- Udder -->
+  <ellipse cx="205" cy="210" rx="16" ry="9" fill="#2A6B55" />
+  <!-- Breed name -->
+  <text x="200" y="275" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#1B4D3E">Sahiwal</text>
+  <!-- Decorative line -->
+  <line x1="155" y1="282" x2="245" y2="282" stroke="#E8913A" stroke-width="2" stroke-linecap="round" />
+</svg>

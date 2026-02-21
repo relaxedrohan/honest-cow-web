@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+  <!-- Cow icon -->
+  <g transform="translate(5, 8)">
+    <!-- Cow head -->
+    <ellipse cx="16" cy="20" rx="12" ry="10" fill="#ffffff" />
+    <!-- Horns -->
+    <path d="M8 12 Q4 5 7 2" stroke="#E8913A" stroke-width="2" fill="none" stroke-linecap="round" />
+    <path d="M24 12 Q28 5 25 2" stroke="#E8913A" stroke-width="2" fill="none" stroke-linecap="round" />
+    <!-- Ears -->
+    <ellipse cx="5" cy="16" rx="4" ry="2.5" fill="#d1d5db" transform="rotate(-25 5 16)" />
+    <ellipse cx="27" cy="16" rx="4" ry="2.5" fill="#d1d5db" transform="rotate(25 27 16)" />
+    <!-- Eyes -->
+    <circle cx="11" cy="18" r="2" fill="white" />
+    <circle cx="11" cy="18" r="1" fill="#1B4D3E" />
+    <circle cx="21" cy="18" r="2" fill="white" />
+    <circle cx="21" cy="18" r="1" fill="#1B4D3E" />
+    <!-- Snout -->
+    <ellipse cx="16" cy="25" rx="6" ry="4" fill="#d1d5db" />
+    <!-- Nostrils -->
+    <circle cx="14" cy="25" r="1" fill="#e5e7eb" />
+    <circle cx="18" cy="25" r="1" fill="#e5e7eb" />
+  </g>
+  <!-- Text: HONEST -->
+  <text x="45" y="22" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#ffffff" letter-spacing="1.5">HONEST</text>
+  <!-- Text: COW -->
+  <text x="45" y="40" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#E8913A" letter-spacing="2">COW</text>
+  <!-- Subtle leaf accent -->
+  <path d="M130 30 Q138 22 142 28 Q136 32 130 30" fill="rgba(255,255,255,0.4)" />
+</svg>
